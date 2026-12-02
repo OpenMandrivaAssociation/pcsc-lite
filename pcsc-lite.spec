@@ -9,10 +9,10 @@
 Summary:	M.U.S.C.L.E. PC/SC Framework for Linux
 Name:		pcsc-lite
 Version:	2.0.3
-Release:	1
+Release:	2
 License:	BSD-like
 Group:		System/Servers
-Url:		https://pcsclite.alioth.debian.org
+Url:		https://pcsclite.apdu.fr/
 Source0:	https://github.com/LudovicRousseau/PCSC/archive/refs/tags/%{version}.tar.gz
 Source1:	org.debian.pcsc-lite.policy
 BuildRequires:	automake
